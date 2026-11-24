@@ -1,6 +1,6 @@
 file= open('manutxt.txt')
 
-#print(file.readline())
+print(file.readline())
 
 for i in file:
     print(i)

@@ -1,6 +1,7 @@
 from time import time, sleep
 import time
 from playwright.sync_api import Page, expect, Playwright
+from selenium.webdriver.common.devtools.v144 import page
 
 
 def test_UIchecks(page:Page):
@@ -57,9 +58,6 @@ def test_run(playwright: Playwright):
     # ---------------------
     context.close()
     browser.close()
-
-
-
 
 
 

@@ -9,7 +9,7 @@ def pytest_addoption(parser):
     )
 
 @pytest.fixture(scope="session")
-def usercreds(request):
+def  usercreds(request):
     return request.param
 
 @pytest.fixture
